@@ -1,35 +1,35 @@
 {
-  "checked_at": "2026-12-05 14:14 UTC",
+  "checked_at": "2026-12-06 14:09 UTC",
   "sources": {
     "creede": {
       "status": "Check failed",
-      "checked_at": "2026-12-05 14:14 UTC",
+      "checked_at": "2026-12-06 14:09 UTC",
       "url": "https://creederep.org/work-with-us/job-opportunities/",
       "error": "HTTPError",
       "sha256": "844f5e268ea26a1c04be34dbafa83db1dcc414153342f1c21b3c5087451038ee"
     },
     "weathervane": {
       "status": "Changed since previous check",
-      "checked_at": "2026-12-05 14:14 UTC",
-      "sha256": "e44f7562f2d9398e740d9c66d90ca519168050cc9d7dd8c256de6b86141d4a9d",
+      "checked_at": "2026-12-06 14:09 UTC",
+      "sha256": "00d6f3c857dfdda8727aa11791b1294b8c9d4bbb66cad0d862f252c2021c0ff3",
       "url": "https://weathervaneplayhouse.org/audition-information/"
     },
     "woodstock": {
-      "status": "Checked; no change detected",
-      "checked_at": "2026-12-05 14:14 UTC",
-      "sha256": "c79356d477a57dd589ba5a953b729726f34636b47d7f928b6a336a1b083309b0",
+      "status": "Changed since previous check",
+      "checked_at": "2026-12-06 14:09 UTC",
+      "sha256": "77faae281c41c535d23e678486f298b88fa76e47014969d9fe45b161a113036c",
       "url": "https://www.woodstockplayhouse.org/employment-casting"
     },
     "fpta": {
-      "status": "Checked; no change detected",
-      "checked_at": "2026-12-05 14:14 UTC",
-      "sha256": "4f3bd9a893ed23d26aadeebc4755fdb9144a46949a45e0355194bd750e068be2",
+      "status": "Changed since previous check",
+      "checked_at": "2026-12-06 14:09 UTC",
+      "sha256": "c2b66ca3921c658dbba1950e329868ca4d28ad8ca0bb0b0efd7ba6b87b616cd5",
       "url": "https://www.fpta.net/audition-info"
     },
     "alhambra": {
       "status": "Changed since previous check",
-      "checked_at": "2026-12-05 14:14 UTC",
-      "sha256": "f588bd2d1e554ab8aef4a16d196c5b8459e7bc53dac32a2401305ab0310b2cbf",
+      "checked_at": "2026-12-06 14:09 UTC",
+      "sha256": "5b6bbffcdd132245830b0242a2df1978edd41f3316e99cbacd462b9f1a115d74",
       "url": "https://www.alhambrajax.com/employment/"
     }
   }
