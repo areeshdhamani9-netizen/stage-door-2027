@@ -1,35 +1,35 @@
 {
-  "checked_at": "2026-12-15 14:55 UTC",
+  "checked_at": "2026-12-16 13:59 UTC",
   "sources": {
     "creede": {
       "status": "Check failed",
-      "checked_at": "2026-12-15 14:55 UTC",
+      "checked_at": "2026-12-16 13:59 UTC",
       "url": "https://creederep.org/work-with-us/job-opportunities/",
       "error": "HTTPError",
       "sha256": "844f5e268ea26a1c04be34dbafa83db1dcc414153342f1c21b3c5087451038ee"
     },
     "weathervane": {
       "status": "Changed since previous check",
-      "checked_at": "2026-12-15 14:55 UTC",
-      "sha256": "52c8ac8c0ffaec59b3866ef9736fb7cc7b830795228efe290b7050740afed8f6",
+      "checked_at": "2026-12-16 13:59 UTC",
+      "sha256": "0f4eef99f251f695c1d8db36a0f53c7444beb560f57fe58e7c41638355923bbb",
       "url": "https://weathervaneplayhouse.org/audition-information/"
     },
     "woodstock": {
-      "status": "Checked; no change detected",
-      "checked_at": "2026-12-15 14:55 UTC",
-      "sha256": "75ee123b532b38bc598307723006bc52f9de3c54715209a0cee955bf1f743584",
+      "status": "Changed since previous check",
+      "checked_at": "2026-12-16 13:59 UTC",
+      "sha256": "aa3bb02ef46cd062bad90ef2af9cb9d3ad0fe126e0e84db829e8c8ec9104cc84",
       "url": "https://www.woodstockplayhouse.org/employment-casting"
     },
     "fpta": {
       "status": "Checked; no change detected",
-      "checked_at": "2026-12-15 14:55 UTC",
+      "checked_at": "2026-12-16 13:59 UTC",
       "sha256": "9ad2df10bd57a9dc0280f00963e660fe5c24d85fbadf225ea7f6581e4c34cd2c",
       "url": "https://www.fpta.net/audition-info"
     },
     "alhambra": {
       "status": "Changed since previous check",
-      "checked_at": "2026-12-15 14:55 UTC",
-      "sha256": "d2ff60d8a39b078156e98a48677ce534cf9a94a3876058775ce61b2ac127a540",
+      "checked_at": "2026-12-16 13:59 UTC",
+      "sha256": "88795896c7411627e88ff11f4573a6dd4edd590e0dec57e7966cd0b4f5c60ef9",
       "url": "https://www.alhambrajax.com/employment/"
     }
   }
