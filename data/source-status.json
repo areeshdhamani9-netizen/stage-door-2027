@@ -1,35 +1,35 @@
 {
-  "checked_at": "2026-12-19 13:43 UTC",
+  "checked_at": "2026-12-20 17:43 UTC",
   "sources": {
     "creede": {
       "status": "Check failed",
-      "checked_at": "2026-12-19 13:43 UTC",
+      "checked_at": "2026-12-20 17:43 UTC",
       "url": "https://creederep.org/work-with-us/job-opportunities/",
       "error": "HTTPError",
       "sha256": "844f5e268ea26a1c04be34dbafa83db1dcc414153342f1c21b3c5087451038ee"
     },
     "weathervane": {
       "status": "Changed since previous check",
-      "checked_at": "2026-12-19 13:43 UTC",
-      "sha256": "d4ad421f178ed1166b1961da6231080f58c471258d635106aa730d737b2b5b52",
+      "checked_at": "2026-12-20 17:43 UTC",
+      "sha256": "eb3abc45bf32523e1ea2744a4e28b77f8eb145c22bf6099a295a4cc0dd4bd9e6",
       "url": "https://weathervaneplayhouse.org/audition-information/"
     },
     "woodstock": {
       "status": "Changed since previous check",
-      "checked_at": "2026-12-19 13:43 UTC",
-      "sha256": "7cc2a4dc3a0c075cb7f964f570a9b26480a0f6819be29d17b54f125eb340e37b",
+      "checked_at": "2026-12-20 17:43 UTC",
+      "sha256": "96c3de596458c89b58debe04b1a51faf95fa724a2d11f8d24608db1a6e18edb4",
       "url": "https://www.woodstockplayhouse.org/employment-casting"
     },
     "fpta": {
-      "status": "Checked; no change detected",
-      "checked_at": "2026-12-19 13:43 UTC",
-      "sha256": "ca637f713a102b632a62dc5c06ec752dd26ed66207e15727646ae8623f6c06e8",
+      "status": "Changed since previous check",
+      "checked_at": "2026-12-20 17:43 UTC",
+      "sha256": "21df2072422ec2100c92bffbfe4a6b29f5db4fcbc2f7e83c564455e16ee1d3ec",
       "url": "https://www.fpta.net/audition-info"
     },
     "alhambra": {
       "status": "Changed since previous check",
-      "checked_at": "2026-12-19 13:43 UTC",
-      "sha256": "3afde59310d1f8f7059eac920a263648e0a1b82e21558d5124054e791b65eacf",
+      "checked_at": "2026-12-20 17:43 UTC",
+      "sha256": "82e902ea4f2774d403217c499b58c093c61b4c66bd8b3d228e80c1d2dbcff170",
       "url": "https://www.alhambrajax.com/employment/"
     }
   }
